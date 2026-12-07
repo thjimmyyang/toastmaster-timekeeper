@@ -1,7 +1,8 @@
 # Toastmaster Timekeeper
 
 Unofficial speech timer for Toastmasters-style meetings (not affiliated with Toastmasters International).
-Plan and research: `PLAN.md`.
+**Beta (live):** https://thjimmyyang.github.io/toastmaster-timekeeper/ (GitHub Pages, repo `thjimmyyang/toastmaster-timekeeper`).
+To publish an update: bump `CACHE` in `sw.js`, then commit and push to `main`; Pages rebuilds in about a minute.
 
 ## Files
 - `index.html`: the whole app (HTML, CSS, JS in one file)
